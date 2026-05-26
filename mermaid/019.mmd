@@ -1,0 +1,28 @@
+%%{init: {
+  "flowchart": {
+    "defaultRenderer": "elk",
+    "elk": {
+      "edgeRouting": "ORTHOGONAL"
+    }
+  },
+  "themeVariables": {
+    "fontSize": "20px",
+    "fontFamily": "Microsoft YaHei, sans-serif",
+    "nodePadding": 20
+  }
+} }%%
+flowchart TB
+  S([开始]) --> A[选择文件]
+  A --> B{会话类型}
+  B -- 私聊 --> C1[encrypt_file：AES-GCM + RSA封装密钥]
+  B -- 群聊 --> C2[encrypt_file_for_group：生成encrypted_keys]
+  C1 --> D[上传：密文数据 + 密钥材料]
+  C2 --> D
+  D --> E[服务端：保存文件并生成文件消息]
+  E --> F[接收方下载文件]
+  F --> G{是否加密?}
+  G -- 否 --> H[直接保存]
+  G -- 是 --> I[用本地私钥解封装AES密钥并解密]
+  I --> J[保存明文文件]
+  H --> K([结束])
+  J --> K

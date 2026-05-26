@@ -1,0 +1,19 @@
+%%{init: {
+  "flowchart": {
+    "defaultRenderer": "elk",
+    "elk": {
+      "edgeRouting": "ORTHOGONAL"
+    }
+  },
+  "themeVariables": {
+    "fontSize": "20px",
+    "fontFamily": "Microsoft YaHei, sans-serif",
+    "nodePadding": 20
+  }
+} }%%
+flowchart TB
+  S([开始]) --> A[注册/重置口令]
+  A --> B[服务端生成随机盐]
+  B --> C[口令 + 盐 -> 哈希]
+  C --> D[(存储：盐 + 哈希)]
+  D --> E([结束])

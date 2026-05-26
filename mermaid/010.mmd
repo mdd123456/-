@@ -1,0 +1,24 @@
+%%{init: {
+  "flowchart": {
+    "defaultRenderer": "elk",
+    "elk": {
+      "edgeRouting": "ORTHOGONAL"
+    }
+  },
+  "themeVariables": {
+    "fontSize": "20px",
+    "fontFamily": "Microsoft YaHei, sans-serif",
+    "nodePadding": 20
+  }
+} }%%
+flowchart TB
+  S([开始]) --> A[进入群聊窗口]
+  A --> D1{是否群成员?}
+  D1 -- 否 --> X[提示无权限]
+  X --> E([结束])
+  D1 -- 是 --> I[输入消息]
+  I --> P1[调用安全模块：保护并发送]
+  P1 --> SV[服务端：存储并转发给群成员]
+  SV --> R[成员收到消息]
+  R --> P2[调用安全模块：还原并展示]
+  P2 --> E

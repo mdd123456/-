@@ -1,0 +1,17 @@
+direction: down
+
+S: 开始 {shape: oval}
+A: 用户注册 {shape: rectangle}
+B: 客户端生成密钥对（私钥/公钥） {shape: rectangle}
+C: 私钥保护性保存到本地 {shape: rectangle}
+D: 公钥上传至服务端 {shape: rectangle}
+E: 服务端保存公钥并提供受控查询 {shape: rectangle}
+F: 结束 {shape: oval}
+
+S -> A
+A -> B
+B -> C
+B -> D
+D -> E
+C -> F
+E -> F

@@ -1,0 +1,20 @@
+%%{init: {
+  "flowchart": {
+    "defaultRenderer": "elk",
+    "elk": {
+      "edgeRouting": "ORTHOGONAL"
+    }
+  },
+  "themeVariables": {
+    "fontSize": "20px",
+    "fontFamily": "Microsoft YaHei, sans-serif",
+    "nodePadding": 20
+  }
+} }%%
+flowchart TB
+  A[启动客户端] --> B[登录/进入主窗口]
+  B --> C[加载好友/群组/会话]
+  C --> D[建立实时连接]
+  D --> E[收发消息与通知]
+  E --> F[文件上传/下载]
+  E --> G[AI 对话]

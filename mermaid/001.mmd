@@ -1,0 +1,21 @@
+%%{init: {
+  "flowchart": {
+    "defaultRenderer": "elk",
+    "elk": {
+      "edgeRouting": "ORTHOGONAL"
+    }
+  },
+  "themeVariables": {
+    "fontSize": "20px",
+    "fontFamily": "Microsoft YaHei, sans-serif",
+    "nodePadding": 20
+  }
+} }%%
+flowchart TB
+    S([开始]) --> A[用户注册]
+    A --> B[客户端生成密钥对（私钥/公钥）]
+    B --> C[私钥保护性保存到本地]
+    B --> D[公钥上传至服务端]
+    D --> E[服务端保存公钥并提供受控查询]
+    C --> F([结束])
+    E --> F

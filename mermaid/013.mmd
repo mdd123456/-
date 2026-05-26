@@ -1,0 +1,18 @@
+%%{init: {
+  "flowchart": {
+    "defaultRenderer": "elk",
+    "elk": {
+      "edgeRouting": "ORTHOGONAL"
+    }
+  },
+  "themeVariables": {
+    "fontSize": "20px",
+    "fontFamily": "Microsoft YaHei, sans-serif",
+    "nodePadding": 20
+  }
+} }%%
+flowchart TB
+  C[客户端] -->|业务请求/实时消息| S[服务端]
+  C -->|调用| SEC[安全模块]
+  SEC -->|保护/还原能力| C
+  S -->|存储与转发| DB[(数据与文件存储)]

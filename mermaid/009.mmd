@@ -1,0 +1,21 @@
+%%{init: {
+  "flowchart": {
+    "defaultRenderer": "elk",
+    "elk": {
+      "edgeRouting": "ORTHOGONAL"
+    }
+  },
+  "themeVariables": {
+    "fontSize": "20px",
+    "fontFamily": "Microsoft YaHei, sans-serif",
+    "nodePadding": 20
+  }
+} }%%
+flowchart TB
+  S([开始]) --> A[进入私聊窗口]
+  A --> I[输入消息]
+  I --> P1[调用安全模块：保护并发送]
+  P1 --> SV[服务端：存储并转发]
+  SV --> R[接收方收到消息]
+  R --> P2[调用安全模块：还原并展示]
+  P2 --> E([结束])

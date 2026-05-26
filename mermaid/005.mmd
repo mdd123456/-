@@ -1,0 +1,26 @@
+%%{init: {
+  "flowchart": {
+    "defaultRenderer": "elk",
+    "elk": {
+      "edgeRouting": "ORTHOGONAL"
+    }
+  },
+  "themeVariables": {
+    "fontSize": "20px",
+    "fontFamily": "Microsoft YaHei, sans-serif",
+    "nodePadding": 20
+  }
+} }%%
+flowchart TB
+  S([开始]) --> A[用户登录成功]
+  A --> B[签发 access/refresh]
+  B --> C[客户端携带 access 访问接口/建立实时连接]
+  C --> D{access 是否有效?}
+  D -- 是 --> E[服务端执行权限校验并处理请求]
+  E --> F([结束])
+  D -- 否 --> G[客户端使用 refresh 申请续期]
+  G --> H{refresh 是否有效?}
+  H -- 是 --> I[签发新的 access]
+  I --> C
+  H -- 否 --> J[要求重新登录]
+  J --> F

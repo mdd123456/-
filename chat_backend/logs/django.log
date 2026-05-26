@@ -1,0 +1,1395 @@
+WARNING 2026-03-03 19:46:15,495 views 16460 4284 AI 用户不存在，请先运行 create_ai_user 命令
+WARNING 2026-03-03 19:46:54,471 views 16460 20724 AI 用户不存在，请先运行 create_ai_user 命令
+INFO 2026-03-03 19:52:58,188 views 16460 1876 密码解密成功，用户: mading123+020@2925.com
+WARNING 2026-03-03 19:52:58,385 log 16460 22304 Bad Request: /api/auth/login/
+INFO 2026-03-03 19:53:20,656 views 16460 19376 密码解密成功，用户: mading123+020@2925.com
+WARNING 2026-03-03 19:53:20,871 log 16460 22304 Bad Request: /api/auth/login/
+INFO 2026-03-03 19:59:09,472 views 16460 22328 密码解密成功，用户: mading123+020@2925.com
+WARNING 2026-03-03 19:59:09,668 log 16460 22304 Bad Request: /api/auth/login/
+INFO 2026-03-03 20:06:41,030 views 11508 7624 密码解密成功，用户: mading123+020@2925.com
+WARNING 2026-03-03 20:06:41,293 views 11508 7624 登录失败：邮箱 mading123+020@2925.com 密码错误
+WARNING 2026-03-03 20:06:41,306 log 11508 7392 Bad Request: /api/auth/login/
+INFO 2026-03-05 11:16:59,615 views 28440 30860 密码解密成功，用户: mading123+020@2925.com
+WARNING 2026-03-05 11:16:59,881 views 28440 30860 登录失败：邮箱 mading123+020@2925.com 密码错误
+WARNING 2026-03-05 11:16:59,883 log 28440 30936 Bad Request: /api/auth/login/
+WARNING 2026-03-05 11:22:53,466 views 28440 29616 AI 用户不存在，请先运行 create_ai_user 命令
+INFO 2026-03-05 11:27:48,248 views 28440 29496 密码解密成功，用户: mading123+023@2925.com
+INFO 2026-03-05 11:29:28,941 views 28440 31164 密码解密成功，用户: mading123+022@2925.com
+WARNING 2026-03-05 11:29:29,174 views 28440 31164 登录失败：邮箱 mading123+022@2925.com 密码错误
+WARNING 2026-03-05 11:29:29,176 log 28440 30936 Bad Request: /api/auth/login/
+WARNING 2026-03-05 11:31:16,991 views 28440 23920 AI 用户不存在，请先运行 create_ai_user 命令
+INFO 2026-03-05 11:31:29,386 views 28440 30932 密码解密成功，用户: mading123+024@2925.com
+INFO 2026-03-05 11:39:47,454 views 28440 27676 密码解密成功，用户: mading123+024@2925.com
+WARNING 2026-03-05 11:39:47,666 views 28440 27676 登录失败：邮箱 mading123+024@2925.com 密码错误
+WARNING 2026-03-05 11:39:47,668 log 28440 30936 Bad Request: /api/auth/login/
+INFO 2026-03-05 11:40:10,662 views 28440 5292 密码解密成功，用户: mading123+024@2925.com
+INFO 2026-03-05 11:41:08,480 views 28440 23840 密码解密成功，用户: mading123+024@2925.com
+WARNING 2026-03-05 11:42:12,083 views 28440 32472 AI 用户不存在，请先运行 create_ai_user 命令
+INFO 2026-03-05 11:42:17,383 views 28440 32728 密码解密成功，用户: mading123+025@2925.com
+INFO 2026-03-05 11:42:59,184 views 28440 27136 密码解密成功，用户: mading123+024@2925.com
+INFO 2026-03-07 15:03:11,510 views 24552 24520 密码解密成功，用户: mading123+024@2925.com
+INFO 2026-03-07 15:05:10,345 views 24552 5196 密码解密成功，用户: mading123+024@2925.com
+INFO 2026-03-07 15:13:14,678 views 24552 21828 密码解密成功，用户: mading123+024@2925.com
+INFO 2026-03-07 15:13:21,130 _client 24552 19656 HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-03-07 15:18:03,944 views 24552 11208 密码解密成功，用户: mading123+024@2925.com
+INFO 2026-03-07 15:18:59,160 views 24552 10600 密码解密成功，用户: mading123+025@2925.com
+INFO 2026-03-07 15:22:28,304 views 24552 8468 密码解密成功，用户: mading123+025@2925.com
+INFO 2026-03-07 15:22:36,206 views 24552 21528 密码解密成功，用户: mading123+025@2925.com
+INFO 2026-03-07 15:23:11,813 views 24552 24460 密码解密成功，用户: mading123+024@2925.com
+INFO 2026-03-07 15:30:02,783 views 24552 1856 密码解密成功，用户: mading123+024@2925.com
+INFO 2026-03-07 15:33:28,438 views 24552 7268 密码解密成功，用户: mading123+024@2925.com
+WARNING 2026-03-07 15:35:01,000 views 24552 24904 AI 用户不存在，请先运行 create_ai_user 命令
+INFO 2026-03-07 15:35:08,250 views 24552 22648 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-03-07 15:36:31,755 views 24552 21812 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-03-07 15:39:01,099 views 24552 14320 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-03-07 15:43:16,522 views 24552 18976 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-03-07 15:43:50,649 views 24552 23264 密码解密成功，用户: mading123+025@2925.com
+INFO 2026-03-07 15:44:47,389 views 24552 4556 密码解密成功，用户: mading123+025@2925.com
+INFO 2026-03-07 15:45:03,660 views 24552 6072 密码解密成功，用户: mading123+026@2925.com
+WARNING 2026-03-07 15:46:48,973 views 24552 20188 AI 用户不存在，请先运行 create_ai_user 命令
+INFO 2026-03-07 15:46:56,139 views 24552 10204 密码解密成功，用户: mading123+027@2925.com
+INFO 2026-03-07 15:47:03,147 views 24552 216 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-03-07 15:54:09,073 views 10700 22440 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-03-07 15:54:26,868 views 10700 21076 密码解密成功，用户: mading123+027@2925.com
+INFO 2026-03-07 15:55:32,047 views 10700 24496 密码解密成功，用户: mading123+027@2925.com
+WARNING 2026-03-07 15:55:40,984 log 10700 1976 Forbidden: /api/users/0d76f6f4-282e-44ee-8385-fc1228f980e1/public-key/
+INFO 2026-03-07 16:04:50,327 views 21704 24472 密码解密成功，用户: mading123+027@2925.com
+ERROR 2026-03-07 16:05:02,871 utils 21704 23280 未处理异常: name 'Q' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Administrator.USER-20230628UN\AppData\Local\Programs\Python\Python312\Lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator.USER-20230628UN\AppData\Local\Programs\Python\Python312\Lib\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\biye\chat\chat_backend\friends\views.py", line 39, in search_users
+    is_friend = Friendship.are_friends(request.user.id, user.id)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\biye\chat\chat_backend\friends\models.py", line 59, in are_friends
+    Q(user1=user_a, user2=user_b) | Q(user1=user_b, user2=user_a),
+    ^
+NameError: name 'Q' is not defined
+ERROR 2026-03-07 16:05:02,895 log 21704 10344 Internal Server Error: /api/users/search/
+ERROR 2026-03-07 16:05:02,904 utils 21704 8016 未处理异常: name 'Q' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Administrator.USER-20230628UN\AppData\Local\Programs\Python\Python312\Lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator.USER-20230628UN\AppData\Local\Programs\Python\Python312\Lib\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\biye\chat\chat_backend\friends\views.py", line 39, in search_users
+    is_friend = Friendship.are_friends(request.user.id, user.id)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\biye\chat\chat_backend\friends\models.py", line 59, in are_friends
+    Q(user1=user_a, user2=user_b) | Q(user1=user_b, user2=user_a),
+    ^
+NameError: name 'Q' is not defined
+ERROR 2026-03-07 16:05:02,906 log 21704 10344 Internal Server Error: /api/users/search/
+INFO 2026-03-07 16:05:49,367 views 21704 320 密码解密成功，用户: mading123+027@2925.com
+INFO 2026-03-07 16:06:29,997 views 21704 21744 密码解密成功，用户: mading123+027@2925.com
+ERROR 2026-03-07 16:06:37,929 utils 21704 25000 未处理异常: name 'Q' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Administrator.USER-20230628UN\AppData\Local\Programs\Python\Python312\Lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator.USER-20230628UN\AppData\Local\Programs\Python\Python312\Lib\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\biye\chat\chat_backend\friends\views.py", line 39, in search_users
+    is_friend = Friendship.are_friends(request.user.id, user.id)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\biye\chat\chat_backend\friends\models.py", line 59, in are_friends
+    Q(user1=user_a, user2=user_b) | Q(user1=user_b, user2=user_a),
+    ^
+NameError: name 'Q' is not defined
+ERROR 2026-03-07 16:06:37,932 log 21704 10344 Internal Server Error: /api/users/search/
+ERROR 2026-03-07 16:06:37,959 utils 21704 10052 未处理异常: name 'Q' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Administrator.USER-20230628UN\AppData\Local\Programs\Python\Python312\Lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator.USER-20230628UN\AppData\Local\Programs\Python\Python312\Lib\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\biye\chat\chat_backend\friends\views.py", line 39, in search_users
+    is_friend = Friendship.are_friends(request.user.id, user.id)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\biye\chat\chat_backend\friends\models.py", line 59, in are_friends
+    Q(user1=user_a, user2=user_b) | Q(user1=user_b, user2=user_a),
+    ^
+NameError: name 'Q' is not defined
+ERROR 2026-03-07 16:06:37,962 log 21704 10344 Internal Server Error: /api/users/search/
+ERROR 2026-03-07 16:06:39,991 utils 21704 24392 未处理异常: name 'Q' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Administrator.USER-20230628UN\AppData\Local\Programs\Python\Python312\Lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator.USER-20230628UN\AppData\Local\Programs\Python\Python312\Lib\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\biye\chat\chat_backend\friends\views.py", line 39, in search_users
+    is_friend = Friendship.are_friends(request.user.id, user.id)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\biye\chat\chat_backend\friends\models.py", line 59, in are_friends
+    Q(user1=user_a, user2=user_b) | Q(user1=user_b, user2=user_a),
+    ^
+NameError: name 'Q' is not defined
+ERROR 2026-03-07 16:06:39,994 log 21704 10344 Internal Server Error: /api/users/search/
+ERROR 2026-03-07 16:06:44,004 utils 21704 7396 未处理异常: name 'Q' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Administrator.USER-20230628UN\AppData\Local\Programs\Python\Python312\Lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator.USER-20230628UN\AppData\Local\Programs\Python\Python312\Lib\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\biye\chat\chat_backend\friends\views.py", line 39, in search_users
+    is_friend = Friendship.are_friends(request.user.id, user.id)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\biye\chat\chat_backend\friends\models.py", line 59, in are_friends
+    Q(user1=user_a, user2=user_b) | Q(user1=user_b, user2=user_a),
+    ^
+NameError: name 'Q' is not defined
+ERROR 2026-03-07 16:06:44,008 log 21704 10344 Internal Server Error: /api/users/search/
+INFO 2026-03-07 16:07:36,149 views 9408 24280 密码解密成功，用户: mading123+027@2925.com
+ERROR 2026-03-07 16:07:45,343 utils 9408 4048 未处理异常: name 'Q' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Administrator.USER-20230628UN\AppData\Local\Programs\Python\Python312\Lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator.USER-20230628UN\AppData\Local\Programs\Python\Python312\Lib\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\biye\chat\chat_backend\friends\views.py", line 39, in search_users
+    is_friend = Friendship.are_friends(request.user.id, user.id)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\biye\chat\chat_backend\friends\models.py", line 59, in are_friends
+    Q(user1=user_a, user2=user_b) | Q(user1=user_b, user2=user_a),
+    ^
+NameError: name 'Q' is not defined
+ERROR 2026-03-07 16:07:45,348 log 9408 2024 Internal Server Error: /api/users/search/
+ERROR 2026-03-07 16:07:45,375 utils 9408 11432 未处理异常: name 'Q' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Administrator.USER-20230628UN\AppData\Local\Programs\Python\Python312\Lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator.USER-20230628UN\AppData\Local\Programs\Python\Python312\Lib\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\biye\chat\chat_backend\friends\views.py", line 39, in search_users
+    is_friend = Friendship.are_friends(request.user.id, user.id)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\biye\chat\chat_backend\friends\models.py", line 59, in are_friends
+    Q(user1=user_a, user2=user_b) | Q(user1=user_b, user2=user_a),
+    ^
+NameError: name 'Q' is not defined
+ERROR 2026-03-07 16:07:45,378 log 9408 2024 Internal Server Error: /api/users/search/
+ERROR 2026-03-07 16:07:47,405 utils 9408 12192 未处理异常: name 'Q' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Administrator.USER-20230628UN\AppData\Local\Programs\Python\Python312\Lib\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator.USER-20230628UN\AppData\Local\Programs\Python\Python312\Lib\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\biye\chat\chat_backend\friends\views.py", line 39, in search_users
+    is_friend = Friendship.are_friends(request.user.id, user.id)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\biye\chat\chat_backend\friends\models.py", line 59, in are_friends
+    Q(user1=user_a, user2=user_b) | Q(user1=user_b, user2=user_a),
+    ^
+NameError: name 'Q' is not defined
+ERROR 2026-03-07 16:07:47,409 log 9408 2024 Internal Server Error: /api/users/search/
+INFO 2026-03-07 16:09:10,990 views 2636 1700 密码解密成功，用户: mading123+027@2925.com
+INFO 2026-03-07 16:09:32,463 views 2636 11492 密码解密成功，用户: mading123+027@2925.com
+INFO 2026-03-07 16:09:55,871 views 2636 17900 密码解密成功，用户: mading123+025@2925.com
+WARNING 2026-03-07 16:10:09,714 log 2636 16980 Not Found: /api/friends/requests/a268a4af-d019-4308-b5a1-e1eb53c1d89b/respond/
+INFO 2026-03-07 16:15:32,398 views 4732 3940 密码解密成功，用户: mading123+025@2925.com
+INFO 2026-03-07 16:15:38,945 views 4732 25244 进入 respond_friend_request，friendship_id=a268a4af-d019-4308-b5a1-e1eb53c1d89b
+WARNING 2026-03-07 16:15:38,949 log 4732 18904 Not Found: /api/friends/requests/a268a4af-d019-4308-b5a1-e1eb53c1d89b/respond/
+INFO 2026-03-14 07:40:48,675 autoreload 62876 62880 Watching for file changes with StatReloader
+INFO 2026-03-14 08:50:04,018 views 71636 90100 密码解密成功，用户: mading123+025@2925.com
+INFO 2026-03-14 08:55:32,848 views 71636 89248 密码解密成功，用户: mading123+025@2925.com
+INFO 2026-03-14 08:57:20,924 views 71636 64332 密码解密成功，用户: mading123+025@2925.com
+INFO 2026-03-14 09:26:39,415 views 71636 89856 密码解密成功，用户: mading123+025@2925.com
+INFO 2026-03-14 09:27:49,432 views 71636 85712 密码解密成功，用户: mading123+027@2925.com
+INFO 2026-03-14 09:28:18,708 views 71636 89260 密码解密成功，用户: mading123+027@2925.com
+INFO 2026-03-14 09:29:20,326 views 71636 86876 密码解密成功，用户: mading123+027@2925.com
+INFO 2026-03-14 09:29:38,676 views 71636 87664 密码解密成功，用户: mading123+027@2925.com
+INFO 2026-03-14 10:04:13,393 views 87584 87240 密码解密成功，用户: mading123+027@2925.com
+INFO 2026-03-14 10:06:20,358 views 87584 86072 密码解密成功，用户: mading123+027@2925.com
+INFO 2026-03-14 10:08:48,949 views 87584 87676 密码解密成功，用户: mading123+027@2925.com
+INFO 2026-03-14 10:11:27,996 views 87584 88540 密码解密成功，用户: mading123+027@2925.com
+INFO 2026-03-14 10:12:15,154 views 87584 79796 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-03-14 10:44:12,550 views 85272 86172 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-03-14 10:44:54,752 views 85272 86460 密码解密成功，用户: mading123+027@2925.com
+INFO 2026-03-14 11:07:35,772 views 88848 90900 密码解密成功，用户: mading123+027@2925.com
+INFO 2026-03-14 11:08:09,543 views 88848 88020 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-03-14 11:08:15,153 consumers 88848 89436 处理私聊消息: 发送者=53531daf-69dc-4d53-ba97-83ea3b7bbd1a, 接收者=5c3c6944-dbcc-45b4-9437-12d83c52f3cd, 类型=None
+INFO 2026-03-14 11:08:15,189 consumers 88848 89436 消息已保存: message_id=51a97442-46e4-4daa-be5b-b12f6955a4e9, 包含文件信息: file_url=
+INFO 2026-03-14 11:09:16,093 views 88848 91348 文件上传请求: 用户=5c3c6944-dbcc-45b4-9437-12d83c52f3cd, 文件名=requirements.txt
+INFO 2026-03-14 11:09:27,709 consumers 88848 89436 处理私聊消息: 发送者=5c3c6944-dbcc-45b4-9437-12d83c52f3cd, 接收者=53531daf-69dc-4d53-ba97-83ea3b7bbd1a, 类型=None
+INFO 2026-03-14 11:09:27,715 consumers 88848 89436 消息已保存: message_id=008ac677-5bde-4327-93f6-29623394fc2a, 包含文件信息: file_url=
+INFO 2026-03-14 11:17:22,811 views 89092 89492 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-03-14 11:17:47,700 _client 89092 84964 HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-03-14 11:18:16,852 consumers 89092 84964 处理私聊消息: 发送者=53531daf-69dc-4d53-ba97-83ea3b7bbd1a, 接收者=5c3c6944-dbcc-45b4-9437-12d83c52f3cd, 类型=None
+INFO 2026-03-14 11:18:16,876 consumers 89092 84964 消息已保存: message_id=66d94646-196a-49ee-a330-172eec46ef8a, 包含文件信息: file_url=
+INFO 2026-03-14 11:18:48,746 views 89092 92020 文件上传请求: 用户=53531daf-69dc-4d53-ba97-83ea3b7bbd1a, 文件名=requirements.txt
+INFO 2026-03-14 11:20:15,423 views 89092 89232 密码解密成功，用户: mading123+027@2925.com
+INFO 2026-03-14 11:20:26,016 views 89092 88432 文件上传请求: 用户=53531daf-69dc-4d53-ba97-83ea3b7bbd1a, 文件名=requirements.txt
+INFO 2026-03-14 11:33:10,939 views 89128 84124 密码解密成功，用户: mading123+027@2925.com
+INFO 2026-03-14 11:33:57,001 views 89128 83512 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-03-14 11:34:02,189 consumers 89128 79804 处理私聊消息: 发送者=5c3c6944-dbcc-45b4-9437-12d83c52f3cd, 接收者=53531daf-69dc-4d53-ba97-83ea3b7bbd1a, 类型=None
+INFO 2026-03-14 11:34:02,231 consumers 89128 79804 消息已保存: message_id=76bf47eb-c823-438e-bede-78d8d5567528, 包含文件信息: file_url=
+INFO 2026-03-14 11:34:55,746 consumers 89128 79804 处理私聊消息: 发送者=5c3c6944-dbcc-45b4-9437-12d83c52f3cd, 接收者=53531daf-69dc-4d53-ba97-83ea3b7bbd1a, 类型=None
+INFO 2026-03-14 11:34:55,767 consumers 89128 79804 消息已保存: message_id=9dc508ed-2df3-4c8c-b80a-3173cf3402b8, 包含文件信息: file_url=
+INFO 2026-03-14 11:46:41,767 views 84692 91212 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-03-14 11:47:08,946 views 84692 86776 密码解密成功，用户: mading123+027@2925.com
+INFO 2026-03-14 11:47:16,502 consumers 84692 89812 处理私聊消息: 发送者=5c3c6944-dbcc-45b4-9437-12d83c52f3cd, 接收者=53531daf-69dc-4d53-ba97-83ea3b7bbd1a, 类型=None
+INFO 2026-03-14 11:47:16,531 consumers 84692 89812 消息已保存: message_id=80073633-c7f5-4059-8a72-ca7f94358438, 包含文件信息: file_url=
+INFO 2026-03-14 11:47:36,041 consumers 84692 89812 处理私聊消息: 发送者=5c3c6944-dbcc-45b4-9437-12d83c52f3cd, 接收者=53531daf-69dc-4d53-ba97-83ea3b7bbd1a, 类型=None
+INFO 2026-03-14 11:47:36,057 consumers 84692 89812 消息已保存: message_id=1c8975ae-2ba5-4c3f-9ea3-98960728a572, 包含文件信息: file_url=
+INFO 2026-03-14 12:06:13,872 views 81572 91224 密码解密成功，用户: mading123+027@2925.com
+INFO 2026-03-14 12:06:48,660 views 81572 78452 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-03-14 12:06:53,581 consumers 81572 86952 处理私聊消息: 发送者=53531daf-69dc-4d53-ba97-83ea3b7bbd1a, 接收者=5c3c6944-dbcc-45b4-9437-12d83c52f3cd, 类型=None
+INFO 2026-03-14 12:06:53,606 consumers 81572 86952 消息已保存: message_id=c4f96f69-657b-4c3a-bc6d-4e923bcf5721, 包含文件信息: file_url=
+INFO 2026-03-14 12:14:02,755 views 81572 83648 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-03-14 14:11:03,237 views 86952 95132 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-03-14 16:58:53,326 views 87204 97432 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-03-25 10:56:06,711 views 29188 30468 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-03-25 10:56:22,078 consumers 29188 29632 处理私聊消息: 发送者=53531daf-69dc-4d53-ba97-83ea3b7bbd1a, 接收者=07743ec0-6235-4897-9069-32ed129783ea, 类型=None
+INFO 2026-03-25 10:56:22,117 consumers 29188 29632 消息已保存: message_id=c34d9e7f-3c77-4ec8-acb5-ee21d43962a4, 包含文件信息: file_url=
+INFO 2026-03-25 13:22:29,824 views 41852 41944 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-03-25 13:27:21,553 views 41852 44880 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-03-25 13:29:37,749 views 41852 45308 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-03-25 13:37:51,365 views 41852 40508 密码解密成功，用户: mading123+026@2925.com
+WARNING 2026-03-25 13:52:51,786 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 13:53:21,798 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 13:53:51,783 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 13:54:21,776 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 13:54:51,789 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 13:55:21,774 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 13:55:51,783 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 13:56:21,800 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 13:56:51,773 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 13:57:21,791 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 13:57:51,777 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 13:58:21,783 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 13:58:51,776 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 13:59:21,774 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 13:59:51,782 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:00:21,781 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:00:51,789 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:01:21,776 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:01:51,782 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:02:21,800 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:02:51,779 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:03:21,776 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:03:51,775 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:04:21,782 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:04:51,775 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:05:21,775 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:05:51,774 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:06:21,777 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:06:51,783 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:07:21,781 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:07:51,788 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:08:21,800 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:08:51,776 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:09:21,776 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:09:51,796 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:10:21,796 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:10:51,782 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:11:21,790 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:11:51,782 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:12:21,793 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:12:51,776 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:13:21,797 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:13:51,796 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:14:21,783 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:14:51,778 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:15:21,774 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:15:51,794 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:16:21,788 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:16:51,795 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:17:21,801 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:17:51,778 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:18:21,791 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:18:51,803 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:19:21,797 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:19:51,805 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:20:21,805 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:20:51,792 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:21:21,798 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:21:51,795 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:22:21,796 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:22:51,794 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:23:21,795 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:23:51,798 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:24:21,798 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:24:51,787 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:25:21,786 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:25:51,787 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:26:21,781 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:26:51,776 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:27:21,799 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:27:51,782 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:28:21,784 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:28:51,795 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:29:21,793 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:29:51,776 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:30:21,782 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:30:51,801 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-03-25 14:31:21,801 log 41852 43836 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-01 16:08:04,394 log 66636 65096 Not Found: /
+WARNING 2026-04-01 16:08:04,707 log 66636 65096 Not Found: /favicon.ico
+INFO 2026-04-01 16:09:01,420 autoreload 59848 66316 Watching for file changes with StatReloader
+WARNING 2026-04-01 16:09:07,026 log 66636 65096 Not Found: /
+WARNING 2026-04-01 16:09:21,878 log 59848 66600 Not Found: /
+WARNING 2026-04-01 16:09:45,631 log 59848 66600 Not Found: /
+INFO 2026-04-01 16:52:00,372 autoreload 59848 66316 E:\biye\chat\chat_backend\chat_backend\celery.py changed, reloading.
+INFO 2026-04-01 16:52:02,228 autoreload 60760 60612 Watching for file changes with StatReloader
+INFO 2026-04-02 16:49:52,003 views 67380 90716 密码解密成功，用户: mading123+026@2925.com
+WARNING 2026-04-02 17:06:02,970 views 69876 91900 AI 用户不存在，请先运行 create_ai_user 命令
+INFO 2026-04-02 17:06:08,403 views 69876 54908 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-02 17:06:26,469 views 69876 91276 密码解密成功，用户: mading123+040@2925.com
+INFO 2026-04-02 17:10:21,231 views 69876 88192 密码解密成功，用户: mading123+040@2925.com
+INFO 2026-04-02 17:10:29,727 views 69876 80356 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-02 17:11:47,034 views 69876 87860 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-02 17:13:11,493 views 69876 69016 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-02 17:18:07,197 views 69876 86152 密码解密成功，用户: mading123+040@2925.com
+INFO 2026-04-02 17:19:15,321 views 69876 54584 密码解密成功，用户: mading123+040@2925.com
+INFO 2026-04-02 17:21:07,765 views 69876 71808 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-02 17:22:16,769 consumers 69876 72040 处理私聊消息: 发送者=c2884e1b-2045-4f01-a7d8-dd48449b411f, 接收者=53531daf-69dc-4d53-ba97-83ea3b7bbd1a, 类型=None
+INFO 2026-04-02 17:22:16,795 consumers 69876 72040 消息已保存: message_id=dc7f898a-8885-4f6f-8a59-4b4f626988dd, 包含文件信息: file_url=
+INFO 2026-04-02 17:26:21,067 views 91700 52880 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-02 17:26:38,801 views 91700 92080 密码解密成功，用户: mading123+040@2925.com
+INFO 2026-04-02 17:27:24,916 views 91700 75624 密码解密成功，用户: mading123+040@2925.com
+WARNING 2026-04-02 17:27:43,843 log 91700 82672 Unauthorized: /api/users/53531daf-69dc-4d53-ba97-83ea3b7bbd1a/public-key/
+WARNING 2026-04-02 17:27:44,230 log 91700 82672 Not Found: /favicon.ico
+INFO 2026-04-02 17:30:50,380 views 91700 81752 密码解密成功，用户: mading123+040@2925.com
+WARNING 2026-04-02 17:30:56,143 log 91700 82672 Forbidden: /api/users/c2884e1b-2045-4f01-a7d8-dd48449b411f/public-key/
+INFO 2026-04-02 17:38:22,625 views 90556 91148 密码解密成功，用户: mading123+040@2925.com
+INFO 2026-04-02 17:38:47,111 views 90556 91660 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-02 17:47:57,690 views 55144 88788 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-02 17:48:29,479 views 55144 90472 密码解密成功，用户: mading123+040@2925.com
+INFO 2026-04-02 17:53:34,280 views 90960 90412 密码解密成功，用户: mading123+040@2925.com
+INFO 2026-04-02 17:53:46,913 views 90960 91900 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-02 18:08:54,065 views 91792 74468 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-02 18:09:01,677 views 91792 49316 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-02 18:09:16,169 views 91792 53880 密码解密成功，用户: mading123+040@2925.com
+INFO 2026-04-02 18:22:50,478 views 90044 74396 密码解密成功，用户: mading123+040@2925.com
+INFO 2026-04-02 18:23:20,634 views 90044 72448 密码解密成功，用户: mading123+026@2925.com
+WARNING 2026-04-02 18:51:34,387 log 67172 88348 Unauthorized: /api/friends/requests/pending/
+INFO 2026-04-02 18:51:43,500 views 67172 90244 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-02 18:52:00,162 views 67172 82572 文件上传请求: 用户=53531daf-69dc-4d53-ba97-83ea3b7bbd1a, 文件名=22016022202-马丁丁-实践报告.docx
+WARNING 2026-04-02 18:52:00,166 log 67172 88348 Bad Request: /api/files/upload/
+INFO 2026-04-02 18:52:15,650 views 67172 91112 文件上传请求: 用户=53531daf-69dc-4d53-ba97-83ea3b7bbd1a, 文件名=C82B4A5F0BBD1D45473FAFDC1356C90F.png
+WARNING 2026-04-02 18:52:15,664 log 67172 88348 Bad Request: /api/files/upload/
+INFO 2026-04-02 19:01:45,504 views 88128 72656 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-02 19:02:06,221 views 88128 91368 文件上传请求: 用户=53531daf-69dc-4d53-ba97-83ea3b7bbd1a, 文件名=001.jpg
+INFO 2026-04-02 19:02:28,288 views 88128 89404 密码解密成功，用户: mading123+040@2925.com
+INFO 2026-04-02 19:02:50,512 consumers 88128 72144 处理私聊消息: 发送者=c2884e1b-2045-4f01-a7d8-dd48449b411f, 接收者=53531daf-69dc-4d53-ba97-83ea3b7bbd1a, 类型=None
+INFO 2026-04-02 19:02:50,519 consumers 88128 72144 消息已保存: message_id=c5f89d2d-19fc-4e71-8289-bd5519344678, 包含文件信息: file_url=
+INFO 2026-04-02 19:08:37,169 views 52368 85640 密码解密成功，用户: mading123+040@2925.com
+INFO 2026-04-02 19:08:48,666 consumers 52368 28548 处理私聊消息: 发送者=c2884e1b-2045-4f01-a7d8-dd48449b411f, 接收者=53531daf-69dc-4d53-ba97-83ea3b7bbd1a, 类型=None
+INFO 2026-04-02 19:08:48,673 consumers 52368 28548 消息已保存: message_id=1c37549b-98f7-4fc0-9713-b933b3336cf7, 包含文件信息: file_url=
+INFO 2026-04-02 19:09:14,190 views 52368 86824 文件上传请求: 用户=c2884e1b-2045-4f01-a7d8-dd48449b411f, 文件名=001.jpg
+INFO 2026-04-02 19:09:33,390 views 52368 82068 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-02 19:14:37,467 views 91872 45960 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-02 19:19:29,530 views 30812 90752 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-02 19:20:02,167 consumers 30812 88996 处理私聊消息: 发送者=53531daf-69dc-4d53-ba97-83ea3b7bbd1a, 接收者=c2884e1b-2045-4f01-a7d8-dd48449b411f, 类型=None
+INFO 2026-04-02 19:20:02,191 consumers 30812 88996 消息已保存: message_id=197b51d1-c270-4852-8a6e-805809e663db, 包含文件信息: file_url=
+INFO 2026-04-02 19:24:16,506 views 30812 79020 文件上传请求: 用户=53531daf-69dc-4d53-ba97-83ea3b7bbd1a, 文件名=22016022202-马丁丁-实践报告.docx
+WARNING 2026-04-02 19:34:29,954 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:34:59,939 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:35:29,961 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:35:59,937 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:36:29,960 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:36:59,935 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:37:29,935 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:37:59,940 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:38:29,956 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:38:59,938 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:39:29,940 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:39:59,933 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:40:29,948 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:40:59,936 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:41:29,959 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:41:59,937 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:42:29,934 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:42:59,940 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:43:29,940 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:43:59,949 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:44:29,940 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:44:59,953 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:45:29,955 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:45:59,951 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:46:29,953 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:46:59,951 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:47:29,938 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:47:59,939 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:48:29,946 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:48:59,950 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:49:29,939 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:49:59,941 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:50:29,941 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:50:59,960 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:51:29,954 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:51:39,169 log 30812 87772 Unauthorized: /api/ai/sessions/4853cfe3-907b-482d-9826-8d6b02be54da/messages/
+WARNING 2026-04-02 19:51:40,408 log 30812 87772 Unauthorized: /api/ai/sessions/4853cfe3-907b-482d-9826-8d6b02be54da/messages/
+INFO 2026-04-02 19:51:48,488 _client 30812 88996 HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+WARNING 2026-04-02 19:51:59,956 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:52:29,941 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:52:59,953 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:53:29,965 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:53:59,956 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:54:29,950 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:54:59,940 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:55:29,939 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:55:59,947 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:56:29,954 log 30812 87772 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 19:56:39,161 log 30812 87772 Unauthorized: /api/messages/private/
+WARNING 2026-04-02 19:56:40,972 log 30812 87772 Unauthorized: /api/messages/private/
+WARNING 2026-04-02 19:56:41,413 log 30812 87772 Unauthorized: /api/messages/private/
+WARNING 2026-04-02 19:56:41,758 log 30812 87772 Unauthorized: /api/messages/private/
+WARNING 2026-04-02 19:56:42,165 log 30812 87772 Unauthorized: /api/messages/private/
+WARNING 2026-04-02 19:56:42,646 log 30812 87772 Unauthorized: /api/messages/private/
+WARNING 2026-04-02 19:56:52,399 log 30812 87772 Unauthorized: /api/files/upload/
+INFO 2026-04-02 20:00:07,601 views 85696 94224 密码解密成功，用户: mading123+026@2925.com
+WARNING 2026-04-02 20:15:08,201 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:15:38,199 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:16:08,211 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:16:38,192 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:17:08,191 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:17:38,199 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:18:08,208 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:18:38,200 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:19:08,210 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:19:38,212 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:20:08,201 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:20:38,197 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:21:08,189 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:21:38,186 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:22:08,203 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:22:38,205 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:23:08,187 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:23:38,200 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:24:08,207 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:24:38,204 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:25:08,212 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:25:38,193 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:26:08,193 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:26:38,192 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:27:08,201 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:27:38,209 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:28:08,192 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:28:38,206 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:29:08,201 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:29:38,213 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:30:08,191 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:30:38,190 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:31:08,185 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:31:38,193 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:32:08,190 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:32:38,206 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:33:08,197 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:33:38,202 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:34:08,197 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:34:38,198 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:35:08,188 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:35:38,212 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:36:08,191 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:36:38,192 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:37:08,191 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:37:38,201 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:38:08,192 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:38:38,202 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:39:08,188 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:39:38,190 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:40:08,202 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:40:38,191 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:41:08,185 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:41:38,200 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:42:08,208 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:42:38,210 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:43:08,192 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:43:38,186 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:44:08,187 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+INFO 2026-04-02 20:44:19,198 autoreload 90608 91224 Watching for file changes with StatReloader
+WARNING 2026-04-02 20:44:32,607 log 85696 54316 Not Found: /static/admin/css/base.css
+WARNING 2026-04-02 20:44:32,607 log 85696 89104 Not Found: /static/admin/css/dark_mode.css
+WARNING 2026-04-02 20:44:32,608 log 85696 90488 Not Found: /static/admin/js/theme.js
+WARNING 2026-04-02 20:44:32,608 log 85696 93212 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 20:44:32,608 log 85696 54316 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 20:44:32,609 log 85696 81020 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 20:44:32,623 log 85696 93212 Not Found: /static/admin/js/nav_sidebar.js
+WARNING 2026-04-02 20:44:35,515 log 85696 89104 Not Found: /static/admin/css/base.css
+WARNING 2026-04-02 20:44:35,516 log 85696 89104 Not Found: /static/admin/css/dark_mode.css
+WARNING 2026-04-02 20:44:35,517 log 85696 93212 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 20:44:35,517 log 85696 54316 Not Found: /static/admin/js/theme.js
+WARNING 2026-04-02 20:44:35,517 log 85696 90488 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 20:44:35,518 log 85696 81020 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 20:44:35,537 log 85696 90488 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 20:44:35,537 log 85696 89104 Not Found: /static/admin/js/nav_sidebar.js
+WARNING 2026-04-02 20:44:38,186 log 85696 93212 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:44:39,394 log 85696 89104 Not Found: /static/admin/css/dark_mode.css
+WARNING 2026-04-02 20:44:39,395 log 85696 54316 Not Found: /static/admin/js/theme.js
+WARNING 2026-04-02 20:44:39,395 log 85696 93212 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 20:44:39,395 log 85696 90488 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 20:44:39,395 log 85696 73948 Not Found: /static/admin/css/base.css
+WARNING 2026-04-02 20:44:39,395 log 85696 45960 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 20:44:39,423 log 85696 73948 Not Found: /static/admin/js/nav_sidebar.js
+WARNING 2026-04-02 20:44:39,424 log 85696 89104 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 20:44:39,424 log 85696 90488 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 20:45:08,202 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:45:38,201 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:46:08,213 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:46:38,210 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:47:08,214 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:47:38,205 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:48:08,207 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:48:38,213 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:49:08,210 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:49:38,208 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:50:08,206 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:50:38,192 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:51:08,202 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:51:38,211 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:52:08,212 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:52:38,192 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:53:08,186 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:53:38,205 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:54:08,199 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:54:38,210 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:55:08,202 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:55:38,190 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:56:08,198 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:56:38,192 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:57:08,193 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:57:38,190 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:58:08,213 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:58:38,200 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:59:08,212 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 20:59:38,197 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:00:08,186 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:00:38,190 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:01:08,207 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:01:38,201 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:02:08,191 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:02:38,209 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:03:08,191 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:03:38,192 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:04:08,192 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:04:38,198 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:05:08,193 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:05:38,207 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:06:08,190 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:06:38,188 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:07:08,209 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:07:38,199 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:08:08,193 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:08:38,206 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:09:08,189 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:09:38,190 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:10:08,191 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:10:38,199 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:11:08,189 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:11:38,212 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:12:08,190 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:12:38,193 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:13:08,188 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:13:38,191 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:14:08,191 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:14:38,206 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:15:08,191 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:15:38,210 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:16:08,199 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:16:38,190 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:17:08,204 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:17:38,192 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:18:08,193 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:18:38,187 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:19:08,207 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:19:38,208 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:20:08,197 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:20:38,186 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:21:08,208 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:21:38,187 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:22:08,206 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:22:38,204 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:23:08,202 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:23:38,207 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:24:08,209 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:24:38,193 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:25:08,204 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:25:38,205 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:26:08,212 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:26:38,193 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:27:08,191 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:27:38,189 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:28:08,198 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:28:38,191 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:29:08,192 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:29:38,186 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:30:08,191 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:30:38,191 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:31:08,199 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:31:38,205 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:32:08,207 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:32:38,213 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:33:08,211 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:33:38,187 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:34:08,191 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:34:38,192 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:35:08,203 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:35:38,202 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:36:08,192 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:36:38,189 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:37:08,193 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:37:38,204 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:38:08,192 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:38:38,192 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:39:08,186 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:39:38,189 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:40:08,193 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:40:38,208 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:41:08,190 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:41:38,206 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:42:08,188 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:42:38,188 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:43:08,204 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:43:38,199 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:44:08,190 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:44:38,199 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:45:08,204 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:45:38,192 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:46:08,200 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:46:38,192 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:47:08,192 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:47:38,191 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:48:08,191 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:48:38,188 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:49:08,191 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:49:38,191 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:50:08,191 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:50:38,213 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:51:08,187 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:51:38,192 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:52:08,185 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:52:38,192 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:53:08,191 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:53:38,193 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:54:08,208 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:54:38,192 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:55:08,209 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:55:38,209 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:56:08,190 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:56:38,192 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:57:08,192 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:57:38,191 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:58:08,206 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:58:38,201 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:59:08,192 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 21:59:38,191 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:00:08,203 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:00:38,191 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:01:08,211 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:01:38,187 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:02:08,207 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:02:38,212 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:03:08,204 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:03:38,191 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:04:08,200 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:04:38,190 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:05:08,208 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:05:38,205 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:06:08,188 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:06:38,185 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:07:08,186 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:07:38,192 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:08:08,206 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:08:38,191 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:09:08,211 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:09:38,213 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:10:08,197 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:10:38,191 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:11:08,188 log 85696 54316 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:11:38,189 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:12:08,203 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:12:19,102 log 85696 45960 Not Found: /static/admin/css/base.css
+WARNING 2026-04-02 22:12:19,120 log 85696 45960 Not Found: /static/admin/css/dark_mode.css
+WARNING 2026-04-02 22:12:19,124 log 85696 73948 Not Found: /static/admin/js/theme.js
+WARNING 2026-04-02 22:12:19,124 log 85696 90488 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:12:19,124 log 85696 93212 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:12:19,126 log 85696 45960 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:12:19,138 log 85696 73948 Not Found: /static/admin/js/nav_sidebar.js
+WARNING 2026-04-02 22:12:22,505 log 85696 90488 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:12:22,505 log 85696 54316 Not Found: /static/admin/css/base.css
+WARNING 2026-04-02 22:12:22,506 log 85696 73948 Not Found: /static/admin/js/theme.js
+WARNING 2026-04-02 22:12:22,506 log 85696 89104 Not Found: /static/admin/css/dark_mode.css
+WARNING 2026-04-02 22:12:22,507 log 85696 93212 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:12:22,507 log 85696 90488 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:12:22,531 log 85696 73948 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:12:22,531 log 85696 89104 Not Found: /static/admin/js/nav_sidebar.js
+WARNING 2026-04-02 22:12:38,185 log 85696 90488 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:12:54,503 log 85696 81020 Unauthorized: /api/users/53531daf-69dc-4d53-ba97-83ea3b7bbd1a/public-key/
+WARNING 2026-04-02 22:13:06,202 log 85696 89104 Not Found: /static/admin/css/base.css
+WARNING 2026-04-02 22:13:06,205 log 85696 54316 Not Found: /static/admin/css/dark_mode.css
+WARNING 2026-04-02 22:13:06,206 log 85696 90488 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:13:06,206 log 85696 81020 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:13:06,207 log 85696 93212 Not Found: /static/admin/js/theme.js
+WARNING 2026-04-02 22:13:06,208 log 85696 89104 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:13:06,240 log 85696 81020 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:13:06,240 log 85696 93212 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:13:06,240 log 85696 90488 Not Found: /static/admin/js/nav_sidebar.js
+WARNING 2026-04-02 22:13:08,199 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:13:09,938 log 85696 93212 Not Found: /static/admin/css/base.css
+WARNING 2026-04-02 22:13:09,940 log 85696 81020 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:13:09,940 log 85696 73948 Not Found: /static/admin/css/dark_mode.css
+WARNING 2026-04-02 22:13:09,940 log 85696 90488 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:13:09,941 log 85696 45960 Not Found: /static/admin/js/theme.js
+WARNING 2026-04-02 22:13:09,941 log 85696 81020 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:13:09,970 log 85696 90488 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:13:09,970 log 85696 81020 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:13:09,970 log 85696 73948 Not Found: /static/admin/js/nav_sidebar.js
+WARNING 2026-04-02 22:13:10,693 log 85696 89104 Not Found: /static/admin/css/dark_mode.css
+WARNING 2026-04-02 22:13:10,693 log 85696 93212 Not Found: /static/admin/css/base.css
+WARNING 2026-04-02 22:13:10,693 log 85696 45960 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:13:10,694 log 85696 81020 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:13:10,694 log 85696 73948 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:13:10,694 log 85696 90488 Not Found: /static/admin/js/theme.js
+WARNING 2026-04-02 22:13:10,727 log 85696 81020 Not Found: /static/admin/js/nav_sidebar.js
+WARNING 2026-04-02 22:13:10,728 log 85696 90488 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:13:10,728 log 85696 83292 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:13:10,729 log 85696 34952 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:13:38,189 log 85696 93212 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:14:08,198 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:14:38,197 log 85696 45960 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:14:42,988 log 85696 45960 Not Found: /static/admin/css/base.css
+WARNING 2026-04-02 22:14:42,990 log 85696 34952 Not Found: /static/admin/css/dark_mode.css
+WARNING 2026-04-02 22:14:42,991 log 85696 81020 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:14:42,992 log 85696 90488 Not Found: /static/admin/js/theme.js
+WARNING 2026-04-02 22:14:42,993 log 85696 89104 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:14:42,995 log 85696 89104 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:14:43,017 log 85696 54316 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:14:43,017 log 85696 81020 Not Found: /static/admin/js/nav_sidebar.js
+WARNING 2026-04-02 22:15:08,200 log 85696 73948 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:15:38,200 log 85696 89104 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:15:46,256 log 85696 90488 Not Found: /
+WARNING 2026-04-02 22:15:53,046 log 85696 90488 Not Found: /static/admin/css/base.css
+WARNING 2026-04-02 22:15:53,047 log 85696 83292 Not Found: /static/admin/css/dark_mode.css
+WARNING 2026-04-02 22:15:53,048 log 85696 81020 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:15:53,049 log 85696 73948 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:15:53,049 log 85696 93212 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:15:53,049 log 85696 45960 Not Found: /static/admin/js/theme.js
+WARNING 2026-04-02 22:15:53,086 log 85696 89104 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:15:53,086 log 85696 83292 Not Found: /static/admin/js/nav_sidebar.js
+WARNING 2026-04-02 22:15:53,086 log 85696 81020 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:15:53,086 log 85696 73948 Not Found: /static/admin/css/responsive.css
+INFO 2026-04-02 22:16:06,488 autoreload 90608 91224 E:\biye\chat\chat_backend\chat_backend\settings\base.py changed, reloading.
+INFO 2026-04-02 22:16:07,551 autoreload 78168 82160 Watching for file changes with StatReloader
+WARNING 2026-04-02 22:16:08,317 log 88024 90232 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:16:38,198 log 88024 90232 Unauthorized: /api/friends/requests/pending/
+INFO 2026-04-02 22:16:49,289 autoreload 94284 93888 Watching for file changes with StatReloader
+WARNING 2026-04-02 22:16:52,430 log 88024 90232 Not Found: /static/admin/css/base.css
+WARNING 2026-04-02 22:16:52,431 log 88024 90368 Not Found: /static/admin/css/dark_mode.css
+WARNING 2026-04-02 22:16:52,432 log 88024 91128 Not Found: /static/admin/js/theme.js
+WARNING 2026-04-02 22:16:52,432 log 88024 90232 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:16:52,433 log 88024 90368 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:16:52,433 log 88024 95064 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:16:52,449 log 88024 90368 Not Found: /static/admin/js/nav_sidebar.js
+WARNING 2026-04-02 22:16:54,882 log 88024 91128 Not Found: /static/admin/css/base.css
+WARNING 2026-04-02 22:16:54,883 log 88024 91128 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:16:54,883 log 88024 95064 Not Found: /static/admin/js/theme.js
+WARNING 2026-04-02 22:16:54,883 log 88024 90232 Not Found: /static/admin/css/dark_mode.css
+WARNING 2026-04-02 22:16:54,883 log 88024 90368 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:16:54,884 log 88024 91128 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:16:54,901 log 88024 90368 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:16:54,901 log 88024 91128 Not Found: /static/admin/js/nav_sidebar.js
+WARNING 2026-04-02 22:16:57,861 log 88024 90232 Not Found: /static/admin/css/dark_mode.css
+WARNING 2026-04-02 22:16:57,862 log 88024 83332 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:16:57,862 log 88024 90368 Not Found: /static/admin/css/base.css
+WARNING 2026-04-02 22:16:57,862 log 88024 91128 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:16:57,863 log 88024 95064 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:16:57,863 log 88024 88080 Not Found: /static/admin/js/theme.js
+WARNING 2026-04-02 22:16:57,897 log 88024 88080 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:16:57,897 log 88024 90368 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:16:57,897 log 88024 83332 Not Found: /static/admin/js/nav_sidebar.js
+WARNING 2026-04-02 22:16:57,898 log 88024 90232 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:17:08,203 log 88024 91128 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:17:11,510 log 88024 83332 Not Found: /static/admin/css/base.css
+WARNING 2026-04-02 22:17:11,512 log 88024 88080 Not Found: /static/admin/css/dark_mode.css
+WARNING 2026-04-02 22:17:11,512 log 88024 95064 Not Found: /static/admin/js/theme.js
+WARNING 2026-04-02 22:17:11,512 log 88024 90368 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:17:11,513 log 88024 90228 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:17:11,514 log 88024 90232 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:17:11,529 log 88024 88080 Not Found: /static/admin/js/nav_sidebar.js
+WARNING 2026-04-02 22:17:22,319 log 88024 83332 Not Found: /static/admin/css/base.css
+WARNING 2026-04-02 22:17:22,321 log 88024 90368 Not Found: /static/admin/css/dark_mode.css
+WARNING 2026-04-02 22:17:22,323 log 88024 88080 Not Found: /static/admin/js/theme.js
+WARNING 2026-04-02 22:17:22,324 log 88024 95064 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:17:22,324 log 88024 90228 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:17:22,324 log 88024 83332 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:17:22,339 log 88024 91128 Not Found: /static/admin/js/nav_sidebar.js
+WARNING 2026-04-02 22:17:22,401 log 88024 83332 Not Found: /favicon.ico
+WARNING 2026-04-02 22:17:22,992 log 88024 91128 Not Found: /static/admin/css/base.css
+WARNING 2026-04-02 22:17:23,019 log 88024 90232 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:17:23,019 log 88024 92324 Not Found: /static/admin/css/dark_mode.css
+WARNING 2026-04-02 22:17:23,019 log 88024 95064 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:17:23,019 log 88024 83332 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:17:23,019 log 88024 90368 Not Found: /static/admin/js/theme.js
+WARNING 2026-04-02 22:17:23,050 log 88024 83332 Not Found: /static/admin/js/nav_sidebar.js
+WARNING 2026-04-02 22:17:23,054 log 88024 90228 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:17:23,054 log 88024 88080 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:17:23,054 log 88024 90232 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:17:23,122 log 88024 83332 Not Found: /favicon.ico
+WARNING 2026-04-02 22:17:23,238 log 88024 83332 Not Found: /static/admin/css/base.css
+WARNING 2026-04-02 22:17:23,242 log 88024 90232 Not Found: /static/admin/js/theme.js
+WARNING 2026-04-02 22:17:23,242 log 88024 95064 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:17:23,242 log 88024 88080 Not Found: /static/admin/css/dark_mode.css
+WARNING 2026-04-02 22:17:23,243 log 88024 90368 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:17:23,243 log 88024 91128 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:17:23,269 log 88024 90368 Not Found: /static/admin/js/nav_sidebar.js
+WARNING 2026-04-02 22:17:23,270 log 88024 92324 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:17:23,272 log 88024 90232 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:17:23,335 log 88024 91128 Not Found: /favicon.ico
+INFO 2026-04-02 22:17:37,297 autoreload 89816 87244 Watching for file changes with StatReloader
+WARNING 2026-04-02 22:17:38,191 log 88024 83332 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:17:42,145 log 88024 90232 Not Found: /static/admin/css/base.css
+WARNING 2026-04-02 22:17:42,146 log 88024 88080 Not Found: /static/admin/css/dark_mode.css
+WARNING 2026-04-02 22:17:42,146 log 88024 83332 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:17:42,147 log 88024 92324 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:17:42,147 log 88024 95064 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:17:42,147 log 88024 90368 Not Found: /static/admin/js/theme.js
+WARNING 2026-04-02 22:17:42,181 log 88024 92324 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:17:42,182 log 88024 95064 Not Found: /static/admin/js/nav_sidebar.js
+WARNING 2026-04-02 22:17:42,182 log 88024 90368 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:17:42,182 log 88024 83332 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:17:42,749 log 88024 88080 Not Found: /static/admin/css/base.css
+WARNING 2026-04-02 22:17:42,774 log 88024 89808 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:17:42,774 log 88024 91128 Not Found: /static/admin/js/theme.js
+WARNING 2026-04-02 22:17:42,774 log 88024 88080 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:17:42,774 log 88024 90228 Not Found: /static/admin/css/dark_mode.css
+WARNING 2026-04-02 22:17:42,775 log 88024 92324 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:17:42,802 log 88024 91128 Not Found: /static/admin/js/nav_sidebar.js
+WARNING 2026-04-02 22:17:42,802 log 88024 90228 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:17:42,802 log 88024 92324 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:17:44,072 log 88024 95064 Not Found: /static/admin/css/base.css
+WARNING 2026-04-02 22:17:44,073 log 88024 90232 Not Found: /static/admin/css/dark_mode.css
+WARNING 2026-04-02 22:17:44,073 log 88024 90228 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:17:44,073 log 88024 92324 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:17:44,074 log 88024 91128 Not Found: /static/admin/js/theme.js
+WARNING 2026-04-02 22:17:44,074 log 88024 89808 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:17:44,102 log 88024 90228 Not Found: /static/admin/js/nav_sidebar.js
+WARNING 2026-04-02 22:17:44,102 log 88024 92324 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:17:44,102 log 88024 91128 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:17:44,171 log 88024 83332 Not Found: /favicon.ico
+WARNING 2026-04-02 22:18:01,759 log 88024 90368 Not Found: /static/admin/css/base.css
+WARNING 2026-04-02 22:18:01,763 log 88024 90228 Not Found: /static/admin/css/dark_mode.css
+WARNING 2026-04-02 22:18:01,764 log 88024 89808 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:18:01,764 log 88024 90232 Not Found: /static/admin/js/theme.js
+WARNING 2026-04-02 22:18:01,765 log 88024 95064 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:18:01,765 log 88024 83332 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:18:01,785 log 88024 89808 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:18:01,785 log 88024 90232 Not Found: /static/admin/js/nav_sidebar.js
+WARNING 2026-04-02 22:18:02,518 log 88024 91128 Not Found: /static/admin/css/base.css
+WARNING 2026-04-02 22:18:02,518 log 88024 89808 Not Found: /static/admin/js/theme.js
+WARNING 2026-04-02 22:18:02,519 log 88024 88080 Not Found: /static/admin/css/dark_mode.css
+WARNING 2026-04-02 22:18:02,519 log 88024 83332 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:18:02,519 log 88024 90368 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:18:02,519 log 88024 90232 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:18:02,536 log 88024 95064 Not Found: /static/admin/js/nav_sidebar.js
+WARNING 2026-04-02 22:18:04,076 log 88024 90228 Not Found: /static/admin/css/base.css
+WARNING 2026-04-02 22:18:04,076 log 88024 91128 Not Found: /static/admin/css/dark_mode.css
+WARNING 2026-04-02 22:18:04,076 log 88024 95064 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:18:04,076 log 88024 39500 Not Found: /static/admin/js/theme.js
+WARNING 2026-04-02 22:18:04,076 log 88024 83332 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:18:04,078 log 88024 90232 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:18:04,099 log 88024 90228 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:18:04,099 log 88024 91128 Not Found: /static/admin/js/nav_sidebar.js
+WARNING 2026-04-02 22:18:04,169 log 88024 83332 Not Found: /favicon.ico
+WARNING 2026-04-02 22:18:06,738 log 88024 89808 Unauthorized: /api/users/53531daf-69dc-4d53-ba97-83ea3b7bbd1a/public-key/
+WARNING 2026-04-02 22:18:08,207 log 88024 92324 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:18:10,376 log 88024 92324 Not Found: /static/admin/css/base.css
+WARNING 2026-04-02 22:18:10,377 log 88024 92324 Not Found: /static/admin/css/dark_mode.css
+WARNING 2026-04-02 22:18:10,378 log 88024 90228 Not Found: /static/admin/js/theme.js
+WARNING 2026-04-02 22:18:10,379 log 88024 90232 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:18:10,380 log 88024 90232 Not Found: /static/admin/css/dashboard.css
+WARNING 2026-04-02 22:18:10,380 log 88024 88080 Not Found: /static/admin/css/responsive.css
+WARNING 2026-04-02 22:18:10,399 log 88024 83332 Not Found: /static/admin/css/nav_sidebar.css
+WARNING 2026-04-02 22:18:10,399 log 88024 90228 Not Found: /static/admin/js/nav_sidebar.js
+WARNING 2026-04-02 22:18:10,491 log 88024 91128 Not Found: /favicon.ico
+WARNING 2026-04-02 22:18:38,200 log 88024 89808 Unauthorized: /api/friends/requests/pending/
+INFO 2026-04-02 22:19:01,012 autoreload 89816 87244 E:\biye\chat\chat_backend\chat_backend\urls.py changed, reloading.
+INFO 2026-04-02 22:19:01,734 autoreload 85948 87408 Watching for file changes with StatReloader
+WARNING 2026-04-02 22:19:08,341 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:19:38,202 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:20:08,188 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:20:38,212 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+INFO 2026-04-02 22:21:05,408 autoreload 34952 90608 Watching for file changes with StatReloader
+WARNING 2026-04-02 22:21:08,200 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:21:29,031 log 95124 87480 Not Found: /
+WARNING 2026-04-02 22:21:38,200 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:22:08,191 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:22:38,198 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:23:08,213 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:23:38,186 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:24:08,210 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:24:38,208 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:25:08,203 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:25:38,189 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:26:08,211 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:26:38,200 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:27:08,202 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:27:38,209 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:28:08,202 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:28:38,191 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:29:08,191 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:29:38,191 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:30:08,206 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:30:38,187 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:31:08,189 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:31:38,187 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:32:08,191 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:32:38,186 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:33:08,190 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:33:38,185 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+ERROR 2026-04-02 22:33:53,502 log 95124 87480 Internal Server Error: /admin/chat_messages/chatmessage/
+Traceback (most recent call last):
+  File "E:\python\pythonProject\.venv\Lib\site-packages\asgiref\sync.py", line 552, in thread_handler
+    raise exc_info[1]
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\core\handlers\exception.py", line 42, in inner
+    response = await get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\asgiref\sync.py", line 552, in thread_handler
+    raise exc_info[1]
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\core\handlers\base.py", line 284, in _get_response_async
+    response = await sync_to_async(
+               ^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\asgiref\sync.py", line 502, in __call__
+    ret = await asyncio.shield(exec_coro)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator.USER-20230628UN\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\asgiref\sync.py", line 556, in thread_handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\template\loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\template\loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\template\defaulttags.py", line 327, in render
+    return nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\template\base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\template\base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\contrib\admin\templatetags\base.py", line 45, in render
+    return super().render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\template\library.py", line 359, in render
+    _dict = self.func(*resolved_args, **resolved_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\contrib\admin\templatetags\admin_list.py", line 446, in date_hierarchy
+    "choices": [
+               ^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\db\models\query.py", line 386, in __iter__
+    self._fetch_all()
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\db\models\query.py", line 1954, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\db\models\query.py", line 273, in __iter__
+    for row in compiler.results_iter(
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1541, in apply_converters
+    value = converter(value, expression, connection)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\db\models\functions\datetime.py", line 353, in convert_value
+    raise ValueError(
+ValueError: Database returned an invalid datetime value. Are time zone definitions for your database installed?
+WARNING 2026-04-02 22:34:08,190 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:34:38,198 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:35:08,208 log 95124 87480 Unauthorized: /api/friends/requests/pending/
+INFO 2026-04-02 22:35:35,948 autoreload 34952 90608 E:\biye\chat\chat_backend\chat_messages\admin.py changed, reloading.
+INFO 2026-04-02 22:35:36,732 autoreload 86996 93276 Watching for file changes with StatReloader
+WARNING 2026-04-02 22:35:38,314 log 86452 69820 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:36:08,207 log 86452 69820 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:36:38,200 log 86452 69820 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:37:08,212 log 86452 69820 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:37:38,203 log 86452 69820 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:38:08,187 log 86452 69820 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:38:38,374 log 83880 82856 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:39:08,208 log 83880 82856 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:39:38,205 log 83880 82856 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:40:08,190 log 83880 82856 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:40:38,298 log 82676 88308 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:41:08,187 log 82676 88308 Unauthorized: /api/friends/requests/pending/
+INFO 2026-04-02 22:38:10,956 autoreload 86996 93276 E:\biye\chat\chat_backend\chat_messages\admin.py changed, reloading.
+INFO 2026-04-02 22:41:14,878 autoreload 94696 87180 Watching for file changes with StatReloader
+INFO 2026-04-02 22:41:20,279 autoreload 52880 83204 Watching for file changes with StatReloader
+WARNING 2026-04-02 22:41:38,188 log 82676 88308 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:42:08,205 log 82676 88308 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:42:38,198 log 82676 88308 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:43:08,198 log 82676 88308 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:43:38,201 log 82676 88308 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:44:08,214 log 82676 88308 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:44:38,207 log 82676 88308 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:45:08,187 log 82676 88308 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:45:38,211 log 82676 88308 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:46:08,211 log 82676 88308 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:46:38,202 log 82676 88308 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:47:08,185 log 82676 88308 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:47:38,203 log 82676 88308 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:48:08,186 log 82676 88308 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:48:38,189 log 82676 88308 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:49:08,209 log 82676 88308 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:49:38,204 log 82676 88308 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:50:08,212 log 82676 88308 Unauthorized: /api/friends/requests/pending/
+INFO 2026-04-02 22:50:25,439 autoreload 52880 83204 E:\biye\chat\chat_backend\files\views.py changed, reloading.
+INFO 2026-04-02 22:50:26,229 autoreload 60824 89628 Watching for file changes with StatReloader
+WARNING 2026-04-02 22:50:38,383 log 80244 90312 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:51:08,204 log 80244 90312 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:51:38,202 log 80244 90312 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:52:08,210 log 80244 90312 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:52:38,211 log 80244 90312 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:53:08,206 log 80244 90312 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:53:38,185 log 80244 90312 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:54:08,198 log 80244 90312 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:54:15,490 log 80244 90312 Unauthorized: /api/files/upload/
+INFO 2026-04-02 22:54:15,513 views 80244 81004 文件上传请求: 用户=53531daf-69dc-4d53-ba97-83ea3b7bbd1a, 文件名=DC54073B-B7BC-43de-A50D-FF05C93DF7FE.png
+WARNING 2026-04-02 22:54:38,187 log 80244 90312 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:55:08,188 log 80244 90312 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:55:38,199 log 80244 90312 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:56:08,188 log 80244 90312 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:56:38,206 log 80244 90312 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:57:08,200 log 80244 90312 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:57:38,200 log 80244 90312 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:58:08,199 log 80244 90312 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:58:38,185 log 80244 90312 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:58:48,191 log 80244 87676 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:59:00,207 log 80244 94216 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:59:14,235 log 80244 94136 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:59:38,184 log 80244 91492 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 22:59:48,202 log 80244 86628 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-02 23:00:00,219 log 80244 81412 Unauthorized: /api/friends/requests/pending/
+INFO 2026-04-02 23:04:29,725 views 60824 86208 密码解密成功，用户: mading123+026@2925.com
+WARNING 2026-04-02 23:04:30,891 log 60824 66368 Not Found: /ws/chat/
+WARNING 2026-04-02 23:04:30,892 log 60824 69016 Not Found: /ws/ai/
+WARNING 2026-04-02 23:04:31,438 log 60824 87704 Not Found: /ws/ai/
+WARNING 2026-04-02 23:04:31,441 log 60824 83472 Not Found: /ws/chat/
+WARNING 2026-04-02 23:04:32,476 log 60824 93512 Not Found: /ws/chat/
+WARNING 2026-04-02 23:04:32,479 log 60824 87792 Not Found: /ws/ai/
+WARNING 2026-04-02 23:04:34,520 log 60824 92956 Not Found: /ws/ai/
+WARNING 2026-04-02 23:04:34,523 log 60824 85604 Not Found: /ws/chat/
+WARNING 2026-04-02 23:04:38,555 log 60824 74200 Not Found: /ws/chat/
+WARNING 2026-04-02 23:04:38,559 log 60824 76128 Not Found: /ws/ai/
+WARNING 2026-04-02 23:04:46,559 log 60824 94348 Not Found: /ws/chat/
+WARNING 2026-04-02 23:04:46,597 log 60824 66340 Not Found: /ws/ai/
+INFO 2026-04-02 23:38:07,215 views 13920 21464 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-03 16:20:12,861 views 35440 34832 密码解密成功，用户: mading123+026@2925.com
+WARNING 2026-04-14 13:47:14,290 log 34052 26936 Bad Request: /api/token/refresh/
+WARNING 2026-04-14 13:53:00,677 log 34052 26936 Unauthorized: /api/messages/group/
+ERROR 2026-04-14 13:53:30,522 utils 34052 29876 未处理异常: ['“<GROUP_ID>”不是一个有效的UUID']
+Traceback (most recent call last):
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2766, in to_python
+    return uuid.UUID(**{input_form: value})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator.USER-20230628UN\AppData\Local\Programs\Python\Python312\Lib\uuid.py", line 178, in __init__
+    raise ValueError('badly formed hexadecimal UUID string')
+ValueError: badly formed hexadecimal UUID string
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\python\pythonProject\.venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\rest_framework\decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\biye\chat\chat_backend\chat_messages\views.py", line 88, in get_group_messages
+    if not GroupMember.objects.filter(group_id=group_id, user=request.user).exists():
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\db\models\query.py", line 1495, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\db\models\query.py", line 1513, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\db\models\query.py", line 1523, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\db\models\sql\query.py", line 1646, in add_q
+    clause, _ = self._add_q(q_object, can_reuse)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\db\models\sql\query.py", line 1678, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\db\models\sql\query.py", line 1588, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\db\models\sql\query.py", line 1415, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\db\models\lookups.py", line 38, in __init__
+    self.rhs = self.get_prep_lookup()
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\db\models\fields\related_lookups.py", line 112, in get_prep_lookup
+    self.rhs = target_field.get_prep_value(self.rhs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2750, in get_prep_value
+    return self.to_python(value)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\python\pythonProject\.venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2768, in to_python
+    raise exceptions.ValidationError(
+django.core.exceptions.ValidationError: ['“<GROUP_ID>”不是一个有效的UUID']
+ERROR 2026-04-14 13:53:30,587 log 34052 26936 Internal Server Error: /api/messages/group/
+WARNING 2026-04-14 13:55:29,899 log 34052 26936 Forbidden: /api/messages/group/
+INFO 2026-04-14 14:19:15,224 autoreload 35184 33180 Watching for file changes with StatReloader
+WARNING 2026-04-14 14:25:11,278 log 34052 26936 Not Found: /favicon.ico
+INFO 2026-04-27 16:21:14,507 views 26108 33032 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-27 16:25:11,312 views 26108 40236 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-27 16:25:57,710 views 26108 39676 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-27 16:33:46,499 views 26108 28208 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-27 16:35:45,686 views 26108 36244 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-27 16:38:32,400 views 26108 24312 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-27 16:38:58,376 _client 26108 23900 HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+WARNING 2026-04-27 16:39:47,918 views 26108 35056 AI 用户不存在，请先运行 create_ai_user 命令
+INFO 2026-04-27 16:48:20,978 views 40400 38020 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-27 16:48:29,832 _client 40400 35488 HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+WARNING 2026-04-27 19:33:56,615 views 29524 34620 AI 用户不存在，请先运行 create_ai_user 命令
+INFO 2026-04-27 19:34:02,864 views 29524 34056 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-27 19:34:50,759 views 29524 38684 密码解密成功，用户: mading123+060@2925.com
+INFO 2026-04-27 19:35:18,919 consumers 29524 26320 处理私聊消息: 发送者=53531daf-69dc-4d53-ba97-83ea3b7bbd1a, 接收者=5d036e9c-d05e-4b29-b86f-7b5790d5b721, 类型=None
+INFO 2026-04-27 19:35:18,952 consumers 29524 26320 消息已保存: message_id=aca56a84-a3bd-4567-ada8-6371be4c64c4, 包含文件信息: file_url=
+INFO 2026-04-27 19:35:24,524 consumers 29524 26320 处理私聊消息: 发送者=5d036e9c-d05e-4b29-b86f-7b5790d5b721, 接收者=53531daf-69dc-4d53-ba97-83ea3b7bbd1a, 类型=None
+INFO 2026-04-27 19:35:24,530 consumers 29524 26320 消息已保存: message_id=a9699463-7846-451e-ac6e-912c91210334, 包含文件信息: file_url=
+WARNING 2026-04-27 20:34:09,324 views 35308 45440 AI 用户不存在，请先运行 create_ai_user 命令
+INFO 2026-04-27 20:34:17,576 views 35308 44964 密码解密成功，用户: mading123+061@2925.com
+INFO 2026-04-27 20:34:48,518 views 35308 42704 密码解密成功，用户: mading123+060@2925.com
+INFO 2026-04-27 20:35:11,066 consumers 35308 42072 处理私聊消息: 发送者=30b31533-677d-47c3-9f30-0d22d0b290c7, 接收者=5d036e9c-d05e-4b29-b86f-7b5790d5b721, 类型=None
+INFO 2026-04-27 20:35:11,085 consumers 35308 42072 消息已保存: message_id=8b668859-4669-4b4d-b908-409a95ffa063, 包含文件信息: file_url=
+INFO 2026-04-27 20:35:32,631 views 35308 31828 文件上传请求: 用户=30b31533-677d-47c3-9f30-0d22d0b290c7, 文件名=src.txt
+INFO 2026-04-27 20:36:52,086 _client 35308 42072 HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-04-27 20:37:09,280 _client 35308 42072 HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-04-27 20:46:50,668 views 35308 44668 密码解密成功，用户: mading123+060@2925.com
+INFO 2026-04-27 20:47:37,870 _client 35308 42072 HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-04-27 20:47:46,986 _client 35308 42072 HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-04-27 20:48:39,744 views 35308 37284 密码解密成功，用户: mading123+026@2925.com
+WARNING 2026-04-27 20:49:48,970 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 20:50:18,950 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 20:50:18,975 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 20:50:48,970 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 20:50:48,999 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 20:51:18,950 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 20:51:18,977 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 20:51:48,949 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 20:51:48,969 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 20:52:18,950 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 20:52:18,983 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 20:52:48,971 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 20:52:49,013 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 20:53:18,966 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 20:53:18,996 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 20:53:48,951 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 20:53:48,978 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 20:54:18,949 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 20:54:18,980 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 20:54:48,951 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 20:54:48,982 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 20:55:18,950 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 20:55:18,975 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 20:55:48,974 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 20:55:49,005 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 20:56:18,951 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 20:56:18,987 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 20:56:48,959 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 20:56:48,989 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 20:57:18,971 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 20:57:19,000 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 20:57:48,949 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 20:57:48,977 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 20:58:18,966 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 20:58:18,973 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 20:58:48,951 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 20:58:48,980 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 20:59:18,951 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 20:59:18,974 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 20:59:48,967 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 20:59:48,998 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:00:18,950 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:00:18,972 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:00:48,968 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:00:49,000 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:01:18,968 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:01:18,997 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:01:48,949 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:01:48,970 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:01:51,074 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:02:18,968 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:02:18,999 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:02:21,085 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:02:21,113 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:02:48,950 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:02:48,972 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:02:51,061 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:02:51,090 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:03:18,952 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:03:18,978 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:03:21,078 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:03:21,106 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:03:48,949 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:03:48,973 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:03:51,061 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:03:51,081 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:04:18,970 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:04:18,999 log 35308 45648 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:04:21,074 log 35308 45648 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:04:21,106 log 35308 45648 Unauthorized: /api/token/refresh/
+INFO 2026-04-27 21:04:35,608 views 35308 40524 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-27 21:05:03,083 views 35308 45584 密码解密成功，用户: mading123+061@2925.com
+INFO 2026-04-27 21:06:42,088 views 35308 37956 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-27 21:10:32,698 views 44096 44016 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-27 21:10:48,649 views 44096 44968 密码解密成功，用户: mading123+061@2925.com
+INFO 2026-04-27 21:11:06,105 views 44096 40608 密码解密成功，用户: mading123+026@2925.com
+WARNING 2026-04-27 21:25:49,064 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:26:19,065 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:26:19,095 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:26:49,051 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:26:49,080 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:27:19,055 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:27:19,085 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:27:49,052 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:27:49,078 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:28:19,061 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:28:19,090 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:28:49,059 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:28:49,092 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:29:19,050 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:29:19,078 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:29:49,061 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:29:49,092 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:30:19,048 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:30:19,075 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:30:49,044 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:30:49,072 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:31:19,050 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:31:19,082 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:31:49,065 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:31:49,094 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:32:19,048 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:32:19,060 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:32:49,051 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:32:49,066 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:33:19,049 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:33:19,079 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:33:49,067 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:33:49,099 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:34:19,059 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:34:19,089 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:34:49,057 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:34:49,067 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:35:19,059 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:35:19,069 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:35:49,065 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:35:49,095 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:36:19,046 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:36:19,074 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:36:49,045 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:36:49,052 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:37:19,048 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:37:19,075 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:37:49,050 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:37:49,077 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:38:19,042 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:38:19,069 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:38:49,071 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:38:49,099 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:39:19,055 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:39:19,085 log 44096 37864 Unauthorized: /api/token/refresh/
+WARNING 2026-04-27 21:39:49,053 log 44096 37864 Unauthorized: /api/friends/requests/pending/
+WARNING 2026-04-27 21:39:49,083 log 44096 37864 Unauthorized: /api/token/refresh/
+INFO 2026-04-27 21:40:29,932 views 44096 45460 密码解密成功，用户: mading123+027@2925.com
+INFO 2026-04-27 21:41:02,311 views 44096 43224 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-27 21:43:16,159 views 44096 44448 密码解密成功，用户: mading123+026@2925.com
+INFO 2026-04-27 21:43:28,025 views 44096 42016 密码解密成功，用户: mading123+027@2925.com
+WARNING 2026-04-27 22:06:30,287 views 25340 24168 AI 用户不存在，请先运行 create_ai_user 命令
+INFO 2026-04-27 22:06:38,174 views 25340 5704 密码解密成功，用户: mading123+065@2925.com
+INFO 2026-04-27 22:07:14,129 views 25340 3632 密码解密成功，用户: mading123+027@2925.com
+INFO 2026-04-27 22:07:37,690 consumers 25340 25512 处理私聊消息: 发送者=5c3c6944-dbcc-45b4-9437-12d83c52f3cd, 接收者=f8372dae-c88d-43c8-af3e-4456180c0fbb, 类型=None
+INFO 2026-04-27 22:07:37,720 consumers 25340 25512 消息已保存: message_id=a9f1bfa4-ab14-4240-8e86-dbde7b5a05ce, 包含文件信息: file_url=
+INFO 2026-04-27 22:07:44,142 consumers 25340 25512 处理私聊消息: 发送者=f8372dae-c88d-43c8-af3e-4456180c0fbb, 接收者=5c3c6944-dbcc-45b4-9437-12d83c52f3cd, 类型=None
+INFO 2026-04-27 22:07:44,182 consumers 25340 25512 消息已保存: message_id=78005457-3555-437e-b2b6-32aa0acca917, 包含文件信息: file_url=
+INFO 2026-04-27 22:07:55,759 views 25340 600 文件上传请求: 用户=5c3c6944-dbcc-45b4-9437-12d83c52f3cd, 文件名=毕业论文帮助文档.txt
+INFO 2026-04-27 22:12:43,557 views 25340 18256 密码解密成功，用户: mading123+027@2925.com
+INFO 2026-04-27 22:15:03,781 views 25340 6780 密码解密成功，用户: mading123+027@2925.com
+INFO 2026-04-27 22:15:28,259 _client 25340 25512 HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-04-27 22:15:51,689 _client 25340 25512 HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO 2026-04-27 22:16:05,322 autoreload 10872 10568 Watching for file changes with StatReloader
+WARNING 2026-04-27 22:16:16,381 log 25340 5424 Not Found: /favicon.ico

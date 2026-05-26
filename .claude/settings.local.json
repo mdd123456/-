@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -Command \"if\\(Test-Path 'e:\\\\biye\\\\chat\\\\论文\\\\diagrams'\\) { Get-ChildItem 'e:\\\\biye\\\\chat\\\\论文\\\\diagrams' | Select-Object Name, Length, LastWriteTime } else { Write-Host 'Directory does not exist' }\")"
+    ]
+  }
+}

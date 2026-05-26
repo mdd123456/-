@@ -1,0 +1,25 @@
+%%{init: {
+  "flowchart": {
+    "defaultRenderer": "elk",
+    "elk": {
+      "edgeRouting": "ORTHOGONAL"
+    }
+  },
+  "themeVariables": {
+    "fontSize": "20px",
+    "fontFamily": "Microsoft YaHei, sans-serif",
+    "nodePadding": 20
+  }
+} }%%
+flowchart TB
+  S([开始]) --> A[选择文件]
+  A --> D1{发送还是下载?}
+  D1 -- 发送 --> U1[调用安全模块：保护并上传]
+  U1 --> SV1[服务端：保存文件并生成文件消息]
+  SV1 --> N1[接收方收到文件消息]
+  N1 --> DL1[下载文件]
+  DL1 --> P1[调用安全模块：还原并保存]
+  P1 --> E([结束])
+  D1 -- 下载 --> DL2[从聊天记录选择文件并下载]
+  DL2 --> P2[调用安全模块：还原并保存]
+  P2 --> E

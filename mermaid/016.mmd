@@ -1,0 +1,21 @@
+%%{init: {
+  "flowchart": {
+    "defaultRenderer": "elk",
+    "elk": {
+      "edgeRouting": "ORTHOGONAL"
+    }
+  },
+  "themeVariables": {
+    "fontSize": "20px",
+    "fontFamily": "Microsoft YaHei, sans-serif",
+    "nodePadding": 20
+  }
+} }%%
+flowchart TB
+  S([开始]) --> A[客户端请求服务端登录公钥]
+  A --> B[客户端用RSA-OAEP加密口令]
+  B --> C[提交 encrypted_password]
+  C --> D[服务端用RSA私钥解密口令]
+  D --> E[authenticate 校验口令]
+  E --> F[签发 access/refresh]
+  F --> G([结束])

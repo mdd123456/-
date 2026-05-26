@@ -1,0 +1,25 @@
+%%{init: {
+  "flowchart": {
+    "defaultRenderer": "elk",
+    "elk": {
+      "edgeRouting": "ORTHOGONAL"
+    }
+  },
+  "themeVariables": {
+    "fontSize": "20px",
+    "fontFamily": "Microsoft YaHei, sans-serif",
+    "nodePadding": 20
+  }
+} }%%
+flowchart TB
+  S([开始]) --> A[客户端携带 access 调用接口]
+  A --> B{返回401?}
+  B -- 否 --> C[正常返回]
+  C --> Z([结束])
+  B -- 是 --> D[调用 /api/token/refresh/]
+  D --> E{refresh 是否有效?}
+  E -- 否 --> F[提示重新登录]
+  F --> Z
+  E -- 是 --> G[获取新 access 并更新本地]
+  G --> H[自动重试原请求]
+  H --> C

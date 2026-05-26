@@ -1,0 +1,23 @@
+%%{init: {
+  "flowchart": {
+    "defaultRenderer": "elk",
+    "elk": {
+      "edgeRouting": "ORTHOGONAL"
+    }
+  },
+  "themeVariables": {
+    "fontSize": "20px",
+    "fontFamily": "Microsoft YaHei, sans-serif",
+    "nodePadding": 20
+  }
+} }%%
+flowchart TB
+  S([开始]) --> A[客户端获取对方公钥（受控）]
+  A --> B[生成AES密钥与IV]
+  B --> C[AES-GCM加密内容]
+  C --> D[RSA-OAEP封装AES密钥并生成encrypted_keys]
+  D --> E[WebSocket发送：密文 + encrypted_keys + IV]
+  E --> F[服务端：落库并转发（不解密）]
+  F --> G[接收方：用本地私钥解封装AES密钥]
+  G --> H[AES-GCM解密并展示]
+  H --> I([结束])

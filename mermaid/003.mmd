@@ -1,0 +1,20 @@
+%%{init: {
+  "flowchart": {
+    "defaultRenderer": "elk",
+    "elk": {
+      "edgeRouting": "ORTHOGONAL"
+    }
+  },
+  "themeVariables": {
+    "fontSize": "20px",
+    "fontFamily": "Microsoft YaHei, sans-serif",
+    "nodePadding": 20
+  }
+} }%%
+flowchart TB
+  S([开始]) --> A[客户端获取服务端登录公钥]
+  A --> B[客户端用RSA公钥加密口令]
+  B --> C[提交：加密后的口令]
+  C --> D[服务端用RSA私钥解密口令]
+  D --> E[口令校验并返回登录结果]
+  E --> F([结束])

@@ -1,0 +1,24 @@
+%%{init: {
+  "flowchart": {
+    "defaultRenderer": "elk",
+    "elk": {
+      "edgeRouting": "ORTHOGONAL"
+    }
+  },
+  "themeVariables": {
+    "fontSize": "20px",
+    "fontFamily": "Microsoft YaHei, sans-serif",
+    "nodePadding": 20
+  }
+} }%%
+flowchart TB
+  S([开始]) --> A[发送端获取接收方公钥]
+  A --> B[生成对称密钥与随机向量]
+  B --> C[对数据进行加密得到密文]
+  C --> D[用接收方公钥封装对称密钥]
+  D --> E[发送：密文 + 密钥材料 + 随机向量]
+  E --> F[服务端：存储并转发]
+  F --> G[接收端收到密文与密钥材料]
+  G --> H[用本地私钥解封装对称密钥]
+  H --> I[用对称密钥解密得到明文并展示/保存]
+  I --> J([结束])

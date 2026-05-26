@@ -1,0 +1,7 @@
+PySide6==6.6.0
+requests==2.31.0
+aiohttp==3.9.1
+qasync==0.27.0   # 可选，用于集成 asyncio 与 Qt
+websockets==12.0
+cryptography>=41.0.0
+pycryptodome>=3.20.0

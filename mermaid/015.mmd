@@ -1,0 +1,19 @@
+%%{init: {
+  "flowchart": {
+    "defaultRenderer": "elk",
+    "elk": {
+      "edgeRouting": "ORTHOGONAL"
+    }
+  },
+  "themeVariables": {
+    "fontSize": "20px",
+    "fontFamily": "Microsoft YaHei, sans-serif",
+    "nodePadding": 20
+  }
+} }%%
+flowchart TB
+  S([开始]) --> A[注册/重置口令]
+  A --> B[服务端 set_password]
+  B --> C[(存储口令哈希)]
+  C --> D[登录时 authenticate 校验]
+  D --> E([结束])

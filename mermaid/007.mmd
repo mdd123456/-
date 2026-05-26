@@ -1,0 +1,28 @@
+%%{init: {
+  "flowchart": {
+    "defaultRenderer": "elk",
+    "elk": {
+      "edgeRouting": "ORTHOGONAL"
+    }
+  },
+  "themeVariables": {
+    "fontSize": "20px",
+    "fontFamily": "Microsoft YaHei, sans-serif",
+    "nodePadding": 20
+  }
+} }%%
+flowchart TB
+  S([开始]) --> A[打开客户端]
+  A --> D1{选择注册?}
+  D1 -- 是 --> R1[填写注册信息并验证]
+  R1 --> R2[提交注册]
+  R2 --> E([结束])
+  D1 -- 否 --> D2{选择登录?}
+  D2 -- 是 --> L1[输入账号与口令]
+  L1 --> L2[提交登录请求]
+  L2 --> L3[进入主界面]
+  L3 --> E
+  D2 -- 否 --> D3{找回密码?}
+  D3 -- 是 --> F1[获取验证码并重置口令]
+  F1 --> E
+  D3 -- 否 --> E

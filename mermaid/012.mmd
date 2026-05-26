@@ -1,0 +1,21 @@
+%%{init: {
+  "flowchart": {
+    "defaultRenderer": "elk",
+    "elk": {
+      "edgeRouting": "ORTHOGONAL"
+    }
+  },
+  "themeVariables": {
+    "fontSize": "20px",
+    "fontFamily": "Microsoft YaHei, sans-serif",
+    "nodePadding": 20
+  }
+} }%%
+flowchart TB
+  S([开始]) --> A[进入AI对话页]
+  A --> B[选择/创建会话]
+  B --> I[输入问题]
+  I --> WS[发送请求]
+  WS --> R[接收回复（可流式）]
+  R --> H[保存会话记录]
+  H --> E([结束])

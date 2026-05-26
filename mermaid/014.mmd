@@ -1,0 +1,21 @@
+%%{init: {
+  "flowchart": {
+    "defaultRenderer": "elk",
+    "elk": {
+      "edgeRouting": "ORTHOGONAL"
+    }
+  },
+  "themeVariables": {
+    "fontSize": "20px",
+    "fontFamily": "Microsoft YaHei, sans-serif",
+    "nodePadding": 20
+  }
+} }%%
+flowchart TB
+  S([开始]) --> A[注册]
+  A --> B[客户端生成RSA密钥对]
+  B --> C[公钥上传服务端并与用户绑定]
+  B --> D[私钥用口令派生密钥加密]
+  D --> E[加密私钥保存到本地QSettings]
+  C --> F([结束])
+  E --> F

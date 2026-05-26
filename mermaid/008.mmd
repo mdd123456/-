@@ -1,0 +1,30 @@
+%%{init: {
+  "flowchart": {
+    "defaultRenderer": "elk",
+    "elk": {
+      "edgeRouting": "ORTHOGONAL"
+    }
+  },
+  "themeVariables": {
+    "fontSize": "20px",
+    "fontFamily": "Microsoft YaHei, sans-serif",
+    "nodePadding": 20
+  }
+} }%%
+flowchart TB
+  S([开始]) --> A[进入好友页面]
+  A --> D1{搜索用户?}
+  D1 -- 是 --> S1[输入关键字并搜索]
+  S1 --> S2[查看结果并发送申请]
+  S2 --> D2
+  D1 -- 否 --> D2{处理好友请求?}
+  D2 -- 是 --> R1[查看请求列表]
+  R1 --> R2{同意?}
+  R2 -- 是 --> R3[建立好友关系]
+  R2 -- 否 --> R4[拒绝请求]
+  R3 --> D3
+  R4 --> D3
+  D2 -- 否 --> D3{删除好友?}
+  D3 -- 是 --> D31[选择好友并删除]
+  D31 --> E([结束])
+  D3 -- 否 --> E

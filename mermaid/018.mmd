@@ -1,0 +1,26 @@
+%%{init: {
+  "flowchart": {
+    "defaultRenderer": "elk",
+    "elk": {
+      "edgeRouting": "ORTHOGONAL"
+    }
+  },
+  "themeVariables": {
+    "fontSize": "20px",
+    "fontFamily": "Microsoft YaHei, sans-serif",
+    "nodePadding": 20
+  }
+} }%%
+flowchart TB
+  S([开始]) --> A[客户端加载群成员公钥列表]
+  A --> B[生成AES密钥与IV]
+  B --> C[AES-GCM加密群消息]
+  C --> D[为每个成员生成encrypted_keys字典]
+  D --> E[WebSocket发送：密文 + encrypted_keys + IV]
+  E --> F{服务端校验群成员身份?}
+  F -- 否 --> X[拒绝并返回错误]
+  X --> Z([结束])
+  F -- 是 --> G[服务端：落库并逐成员投递]
+  G --> H[成员：选择自己的密钥材料解封装]
+  H --> I[AES-GCM解密并展示]
+  I --> Z
